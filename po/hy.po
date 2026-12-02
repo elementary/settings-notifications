@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-10-30 17:20+0000\n"
-"PO-Revision-Date: 2026-12-01 19:05+0000\n"
+"PO-Revision-Date: 2026-12-03 21:04+0000\n"
 "Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
 "Language-Team: Armenian <https://l10n.elementaryos.org/projects/settings/"
 "notifications/hy/>\n"
@@ -90,7 +90,7 @@ msgstr "Նոր ծանուցում ստանալիս ձայնը հնչում է մ
 
 #: src/Widgets/AppSettingsView.vala:59 src/Widgets/AppEntry.vala:77
 msgid "Notification Center"
-msgstr "Ծանուցումների կենտրոն"
+msgstr "Ծանուցման կենտրոն"
 
 #: src/Widgets/AppSettingsView.vala:60
 msgid "Show missed notifications in Notification Center."
